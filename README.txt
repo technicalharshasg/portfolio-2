@@ -2,7 +2,7 @@ HARSHA S G — 3D CREATIVE + AI/ML PORTFOLIO
 
 OPEN LOCALLY
 1. Extract the complete ZIP file.
-2. Keep index.html and the assets folder together.
+2. Keep index.html and all supplied image/demo files together in the same folder.
 3. Double-click index.html, or open it in Chrome, Edge or Opera.
 
 INCLUDED
@@ -16,7 +16,7 @@ CONTACT
 The existing portfolio email harshasgr397@gmail.com and phone +91 74112 55905 are retained. The resume PDF contains a different, apparently mistyped email string; confirm the preferred address before publishing.
 
 PUBLISHING
-Upload index.html, README.txt and the complete assets folder to the repository root.
+Upload all supplied files to the repository root, preserving their current layout.
 
 PERFORMANCE NOTES
 - Background artwork is locally stored and optimized as WebP; the portfolio does not depend on remote image services.
