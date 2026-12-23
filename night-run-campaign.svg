@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="760" viewBox="0 0 1000 760">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101523"/><stop offset="1" stop-color="#251a3c"/></linearGradient>
+ <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8b7cff"/><stop offset="1" stop-color="#54d5cf"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="18"/></filter>
+ 
+</defs>
+
+<rect width="1000" height="760" fill="#0b101c"/>
+<circle cx="760" cy="190" r="230" fill="#8b3dff" opacity=".23" filter="url(#glow)"/>
+<path d="M0 560 C260 430 430 730 1000 420 L1000 760 L0 760Z" fill="#171d30"/>
+<path d="M0 615 L1000 300" stroke="#be7cff" stroke-width="4" opacity=".65"/>
+<path d="M0 670 L1000 355" stroke="#53e0d1" stroke-width="2" opacity=".65"/>
+<g fill="none" stroke="#b49dff" opacity=".7"><circle cx="770" cy="265" r="155" stroke-width="2"/><circle cx="770" cy="265" r="125" stroke-width="1"/><path d="M615 265H925M770 110V420"/></g>
+<text x="72" y="88" fill="#a9f1e9" font-size="19" letter-spacing="8" font-family="Arial">HSG / GRAPHIC DESIGN CONCEPTS</text>
+<text x="66" y="300" fill="#fff" font-size="112" font-weight="900" font-family="Arial" letter-spacing="-5">NIGHT</text>
+<text x="66" y="405" fill="#b89cff" font-size="112" font-weight="900" font-family="Arial" letter-spacing="-5">RUN.</text>
+<text x="76" y="460" fill="#d8d9e5" font-size="24" font-family="Arial" letter-spacing="5">CITY AFTER DARK · RUN CLUB</text>
+<rect x="74" y="515" width="280" height="62" rx="31" fill="#a58cff"/>
+<text x="214" y="555" text-anchor="middle" fill="#111321" font-size="20" font-weight="bold" font-family="Arial">MOVE WITH THE NIGHT</text>
+<text x="75" y="688" fill="#9da6b8" font-size="16" letter-spacing="4" font-family="Arial">POSTER / EVENT IDENTITY / SOCIAL</text>
+<text x="915" y="688" fill="#fff" text-anchor="end" font-size="28" font-family="Arial">09</text>
+
+</svg>

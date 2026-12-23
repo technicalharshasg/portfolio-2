@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="760" viewBox="0 0 1000 760">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101523"/><stop offset="1" stop-color="#251a3c"/></linearGradient>
+ <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8b7cff"/><stop offset="1" stop-color="#54d5cf"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="18"/></filter>
+ 
+</defs>
+
+<rect width="1000" height="760" fill="#f3eee4"/>
+<rect x="535" y="80" width="390" height="600" rx="190" fill="#e2d4bd"/>
+<circle cx="730" cy="365" r="180" fill="#b55c3d"/>
+<circle cx="730" cy="365" r="145" fill="#e8c57f"/>
+<circle cx="730" cy="365" r="105" fill="#507b50"/>
+<circle cx="730" cy="365" r="70" fill="#e8e1c8"/>
+<g fill="#c35f35"><circle cx="690" cy="328" r="18"/><circle cx="755" cy="400" r="20"/><circle cx="790" cy="330" r="13"/></g>
+<g fill="#fff1cc"><circle cx="720" cy="380" r="10"/><circle cx="675" cy="397" r="8"/><circle cx="778" cy="373" r="9"/></g>
+<text x="72" y="90" fill="#6c634e" font-family="Arial" font-size="18" letter-spacing="7">HSG / FOOD &amp; BEVERAGE</text>
+<text x="68" y="270" fill="#26392d" font-family="Georgia" font-size="80">MONSOON</text>
+<text x="68" y="355" fill="#b45b3c" font-family="Georgia" font-size="80" font-style="italic">table.</text>
+<text x="76" y="420" fill="#676e57" font-family="Arial" font-size="20" letter-spacing="4">SEASONAL MENU · FRESH STORIES</text>
+<path d="M75 480H430" stroke="#aaa18f" stroke-width="2"/>
+<text x="76" y="530" fill="#4c5747" font-family="Arial" font-size="18">A SOCIAL CAMPAIGN CONCEPT</text>
+<text x="76" y="566" fill="#4c5747" font-family="Arial" font-size="18">MENU DESIGN / PROMOTIONAL ART</text>
+<text x="916" y="700" fill="#6c634e" font-family="Arial" font-size="28" text-anchor="end">12</text>
+
+</svg>

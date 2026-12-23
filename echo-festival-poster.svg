@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="760" viewBox="0 0 1000 760">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101523"/><stop offset="1" stop-color="#251a3c"/></linearGradient>
+ <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8b7cff"/><stop offset="1" stop-color="#54d5cf"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="18"/></filter>
+ 
+</defs>
+
+<rect width="1000" height="760" fill="#f0b83e"/>
+<path d="M0 0H1000V760H0Z" fill="#f0b83e"/>
+<circle cx="765" cy="365" r="245" fill="#f15b3a"/>
+<circle cx="765" cy="365" r="188" fill="#191d2b"/>
+<circle cx="765" cy="365" r="135" fill="none" stroke="#f0b83e" stroke-width="3"/>
+<circle cx="765" cy="365" r="90" fill="none" stroke="#f0b83e" stroke-width="2"/>
+<path d="M620 365H910M765 220V510" stroke="#f0b83e" stroke-width="2" opacity=".7"/>
+<text x="70" y="80" fill="#1e2531" font-family="Arial" font-size="18" letter-spacing="8">HSG / POSTER STUDY</text>
+<text x="65" y="260" fill="#1d2430" font-family="Arial" font-size="110" font-weight="900">ECHO</text>
+<text x="65" y="360" fill="#1d2430" font-family="Arial" font-size="110" font-weight="900">FEST.</text>
+<text x="75" y="420" fill="#4c3b20" font-family="Arial" font-size="22" letter-spacing="4">SOUND · CULTURE · COMMUNITY</text>
+<rect x="74" y="490" width="360" height="58" rx="4" fill="#1d2430"/>
+<text x="254" y="528" fill="#f0b83e" font-family="Arial" font-size="18" font-weight="bold" text-anchor="middle">ONE NIGHT / MANY FREQUENCIES</text>
+<text x="75" y="685" fill="#40341f" font-family="Arial" font-size="16" letter-spacing="4">EVENT CAMPAIGN / POSTER / SOCIAL</text>
+<text x="920" y="685" fill="#1d2430" font-family="Arial" font-size="28" text-anchor="end">11</text>
+
+</svg>

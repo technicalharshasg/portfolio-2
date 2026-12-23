@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="760" viewBox="0 0 1000 760">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101523"/><stop offset="1" stop-color="#251a3c"/></linearGradient>
+ <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8b7cff"/><stop offset="1" stop-color="#54d5cf"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="18"/></filter>
+ 
+</defs>
+
+<rect width="1000" height="760" fill="#e6ded3"/>
+<circle cx="780" cy="170" r="220" fill="#c6b7a7" opacity=".55"/>
+<path d="M0 610 C240 520 500 770 1000 560 V760 H0Z" fill="#d4c6b8"/>
+<rect x="595" y="160" width="220" height="420" rx="68" fill="#eee8df" stroke="#9b8b7d" stroke-width="3"/>
+<rect x="650" y="110" width="110" height="90" rx="18" fill="#3f4e46"/>
+<rect x="671" y="80" width="68" height="42" rx="8" fill="#303b35"/>
+<rect x="635" y="280" width="140" height="190" rx="12" fill="#d7e0d2"/>
+<text x="705" y="340" text-anchor="middle" fill="#405348" font-family="Arial" font-size="20" letter-spacing="5">SOLACE</text>
+<text x="705" y="378" text-anchor="middle" fill="#5e6d61" font-family="Arial" font-size="15">BOTANICAL</text>
+<text x="705" y="410" text-anchor="middle" fill="#5e6d61" font-family="Arial" font-size="15">FACE SERUM</text>
+<text x="78" y="92" fill="#52665a" font-family="Arial" font-size="18" letter-spacing="7">HSG / PRODUCT ART DIRECTION</text>
+<text x="72" y="295" fill="#263b31" font-family="Georgia" font-size="94">Less,</text>
+<text x="72" y="390" fill="#263b31" font-family="Georgia" font-size="94" font-style="italic">but better.</text>
+<text x="80" y="455" fill="#64766a" font-family="Arial" font-size="20" letter-spacing="3">A QUIETER KIND OF CARE</text>
+<path d="M80 500H400" stroke="#89998b" stroke-width="2"/>
+<text x="80" y="550" fill="#53685a" font-family="Arial" font-size="17" letter-spacing="3">PRODUCT VISUAL / PACKAGING CONCEPT</text>
+<text x="915" y="700" fill="#53685a" text-anchor="end" font-family="Arial" font-size="26">10</text>
+
+</svg>

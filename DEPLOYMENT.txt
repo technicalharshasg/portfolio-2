@@ -1,0 +1,25 @@
+HARSHA S G — PORTFOLIO DEPLOYMENT
+
+LOCAL PREVIEW
+1. Extract this ZIP.
+2. Open index.html in Chrome, Edge or Firefox.
+3. Keep the complete assets folder beside index.html.
+
+GITHUB PAGES
+1. Open your portfolio GitHub repository.
+2. Upload the CONTENTS of this folder directly to the repository root.
+3. Commit the files to the main branch.
+4. Open Settings → Pages.
+5. Choose Deploy from a branch → main → /(root), then Save.
+6. Open the GitHub Pages URL when deployment completes.
+
+WORK GALLERY
+- The work section includes all nine artworks extracted from the supplied showcase, plus the eight individual artwork files supplied separately.
+- Additional graphic-design concept examples and three standalone website demos are included.
+- The website demo buttons open local HTML files in assets/demos/.
+- The Canva Essentials card now displays the original certificate scan supplied with this update.
+
+NOTES
+- All artwork and certificate previews are local files in the assets folder.
+- The contact form opens the visitor's email application; it does not submit to a server.
+- Review public contact information and social links before publishing.
